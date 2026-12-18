@@ -1,14 +1,20 @@
 # MDR Ultra Light
 
+[![Open website — GitHub Pages](https://img.shields.io/badge/GitHub_Pages-Live_Demo-2460e0?style=for-the-badge&logo=github&logoColor=white)](https://mitfart.github.io/Web.MDR-Ultra-Light/)
+
 ![Design presentation](images/presentation.jpg)
 
 ![Website screen](images/screen-1.png)
 
-A first-screen website design for a drone.
+A responsive MDR drone series website implemented from the Figma design.
 
 ## About
 
-Designed by [Mitfart](https://github.com/Mitfart) as an independent, abstract web design exercise. This is a concept, not client work or a finished live website. The design may be implemented in HTML in the future.
+Built from the original design by [Mitfart](https://github.com/Mitfart). The model selector and preorder form are demos.
+
+## Run and deploy
+
+Open `index.html` locally. The workflow in `.github/workflows/pages.yml` deploys to GitHub Pages on pushes to `main` (set the Pages source to **GitHub Actions** in repository settings first).
 
 [Open the design in Figma](https://www.figma.com/design/ksBqvApM7vn3usovbo6q3e/YudaevSchool_1?node-id=0-1&t=ZuNvIeEe1YTVssXh-1)
 

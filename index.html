@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="MDR Ultra Light — быстрее, легче, эффективнее.">
+  <title>MDR ULTRA LIGHT</title>
+  <link rel="preload" href="fonts/VelaSans-GX.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/asset-1.png" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="landing">
+    <img class="background" src="assets/asset-1.png" alt="Дрон MDR Balance" fetchpriority="high">
+    <header class="header">
+      <a class="brand" href="./">MDR</a>
+      <nav class="desktop-navigation" aria-label="Основная навигация"><button data-gallery>Каталог</button><button data-about>О компании</button><button data-about>Контакты</button></nav>
+      <button class="header-buy" data-buy>Приобрести</button>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><i></i><i></i><i></i></button>
+      <nav id="mobile-menu" class="mobile-menu" hidden aria-label="Мобильная навигация"><button data-gallery>Каталог</button><button data-about>О компании</button><button data-about>Контакты</button><button class="header-buy" data-buy>Приобрести</button></nav>
+    </header>
+    <section class="headline" aria-labelledby="hero-title"><h1 id="hero-title">MDR ULTRA <span>LIGHT</span></h1><p>Быстрее, легче, эффективнее</p><div class="actions"><button class="primary" data-buy>Оформить предзаказ</button><button class="secondary" data-about>Подробнее</button></div></section>
+    <div class="orbit" aria-hidden="true"></div>
+    <div class="arrows"><button data-step="-1" data-square aria-label="Предыдущая модель"><span>←</span></button><button data-step="1" data-square aria-label="Следующая модель"><span>→</span></button></div>
+    <nav class="models" aria-label="Модели MDR"><button data-model="1" aria-pressed="false">MDR - SONIC</button><button data-model="0" aria-pressed="true">MDR - BALANCE</button><button data-model="2" aria-pressed="false">MDR - BRUISER</button></nav>
+    <div class="thumbnails"><button class="thumbnail" data-square data-model="1" aria-label="Показать MDR Sonic"><img src="assets/asset-2.jpg" alt=""></button><button class="thumbnail" data-square data-model="3" aria-label="Показать дополнительную модель"><img src="assets/asset-4.jpg" alt=""></button><button class="thumbnail more" data-square data-gallery aria-label="Открыть галерею концепта">+53</button></div>
+    <p class="selection-status" role="status" aria-live="polite"></p>
+  </main>
+  <dialog id="buy" aria-labelledby="buy-title"><button class="close" data-close aria-label="Закрыть">×</button><h2 id="buy-title">Предзаказ MDR</h2><p>Портфолио-концепт. Форма демонстрационная: контакты не отправляются.</p><form><label>Email<input type="email" name="email" autocomplete="email" required></label><button class="primary">Проверить заявку</button><p class="form-status" role="status"></p></form></dialog>
+  <dialog id="about" aria-labelledby="about-title"><button class="close" data-close aria-label="Закрыть">×</button><h2 id="about-title">MDR ULTRA LIGHT</h2><p>Быстрее, легче, эффективнее.</p><p>Независимый дизайн-концепт Mitfart, не действующий магазин.</p><a href="https://github.com/Mitfart/Web.MDR-Ultra-Light">Исходный проект ↗</a></dialog>
+  <dialog id="gallery" class="gallery" aria-labelledby="gallery-title"><button class="close" data-close aria-label="Закрыть">×</button><h2 id="gallery-title">Галерея MDR</h2><p>Четыре изображения из материалов концепта. «+53» — элемент оригинального дизайна.</p><div class="gallery-grid"><button data-model="0" aria-label="MDR Balance"><img src="assets/asset-1.png" alt="MDR Balance"></button><button data-model="1" aria-label="MDR Sonic"><img src="assets/asset-2.jpg" alt="MDR Sonic"></button><button data-model="2" aria-label="MDR Bruiser"><img src="assets/asset-3.jpg" alt="MDR Bruiser"></button><button data-model="3" aria-label="Дополнительная модель"><img src="assets/asset-4.jpg" alt="Дополнительная модель"></button></div></dialog>
+</body>
+</html>
