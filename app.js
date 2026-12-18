@@ -21,8 +21,7 @@ document.addEventListener("keydown", (event) => {
 const models = [
   ["assets/asset-1.png", "MDR Balance"],
   ["assets/asset-2.jpg", "MDR Sonic"],
-  ["assets/asset-3.jpg", "MDR Bruiser"],
-  ["assets/asset-4.jpg", "MDR Ultra Light"]
+  ["assets/asset-3.jpg", "MDR Bruiser"]
 ];
 let current = 0;
 const background = document.querySelector(".background");
